@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"}],"uuid":"2e010f4262224ea88c5d20d317f0d1c3","collectionName":"schoolteachers","type":"collection"}

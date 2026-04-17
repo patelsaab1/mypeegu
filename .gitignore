@@ -1,0 +1,34 @@
+# Node / React / general
+node_modules/
+dist/
+build/
+coverage/
+.cache/
+
+# Env / secrets
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Backend runtime artifacts
+backend/cache/
+backend/uploads/
+
+# Documents (avoid committing "my docs")
+*.doc
+*.docx
+*.pdf
+

@@ -1,0 +1,1 @@
+{"indexes":[{"v":{"$numberInt":"2"},"key":{"_id":{"$numberInt":"1"}},"name":"_id_"},{"v":{"$numberInt":"2"},"key":{"templateName":{"$numberInt":"1"}},"name":"templateName_1","background":true,"unique":true}],"uuid":"81bfa5b4b8a045948c631ff0e01129b3","collectionName":"gandt-templates","type":"collection"}

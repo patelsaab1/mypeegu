@@ -1,0 +1,4 @@
+{
+	"name": "MYPEEGU-dev",
+	"dbPath": "mongodb://127.0.0.1:27017/mypeegu?replicaSet=rs0"
+}
